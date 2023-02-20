@@ -15,13 +15,13 @@ Name, Description ratings, overview, director, cast, film still, release date, r
 * All users can view other users' reviews.
 ## 4. WatchList
 * Logged in users can add a movie/show to their watchlist to keep track of what to watch next
-*Logged in users can view all their movies/shows they selected to add to the watchlist and remove when once done
-##5. Likes
-*Logged in users can like movies.
-*Logged in users can remove their own likes on movies.
-*Future Features
-##6. Ratings
-*Logged in users can post a rating for a movie or show
-*Logged in users can view their the average ratings for a movie or show
-##7. Search
-*you can search for specific movies/shows
+* Logged in users can view all their movies/shows they selected to add to the watchlist and remove when once done
+## 5. Likes
+* Logged in users can like movies.
+* Logged in users can remove their own likes on movies.
+* Future Features
+## 6. Ratings
+* Logged in users can post a rating for a movie or show
+* Logged in users can view their the average ratings for a movie or show
+## 7. Search
+* you can search for specific movies/shows
