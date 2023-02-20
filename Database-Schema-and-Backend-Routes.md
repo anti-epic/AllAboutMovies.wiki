@@ -29,9 +29,9 @@
 ### POST /api/:movieId/reviews
 
 * Creates a new review for the specific movie
-### GET /api/reviews/:reviewId
+### PUT /api/reviews/:reviewId
 
-Returns a single review
+* Updates the users review for the specific movie
 ### DELETE /api/reviews/:reviewId
 
 * Deletes a single review
