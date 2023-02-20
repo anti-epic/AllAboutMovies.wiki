@@ -1,12 +1,15 @@
-Backend Routes
-Users
+
+
+# Backend Routes
+
+## Users
 GET /api/users/
 
 Returns the information for all users
 GET /api/users/:id
 
 Returns the information for one user
-Sessions
+## Sessions
 GET /api/auth/
 
 Returns the information for the logged in user
@@ -19,19 +22,19 @@ Logs in a user
 DELETE /api/auth/
 
 Logs out a user
-Systems
-GET /api/systems/
+## Reviews
+GET /api/:movieId/reviews/:reviewId
 
-Returns the information for all systems
-POST /api/systems/
+Returns the reviews for the specific movie
+POST /api/reviews/:reviewId
 
-Creates a new system
-GET /api/systems/:id
+Creates a new review for the specific movie
+GET /api/reviews/:reviewId
 
-Returns the information for one system
-DELETE /api/systems/:id
+Returns a single review
+DELETE /api/reviews/:reviewId
 
-Deletes a system
+Deletes a single review
 Characters
 GET /api/characters/
 
