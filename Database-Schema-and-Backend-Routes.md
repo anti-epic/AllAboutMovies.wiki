@@ -62,6 +62,6 @@
 ### POST /api/:movieId/ratings
 
 * Creates(adds) a rating for the movie
-### PUT /api/:movieId/ratings
+### PUT /api/:movieId/ratings/:reviewId
 
 * Updates the rating for the current movie being viewed
