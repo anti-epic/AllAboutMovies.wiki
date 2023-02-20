@@ -45,17 +45,3 @@ Returns a single review
 ### DELETE /api/watchlist/:watchlistId
 
 * Deletes a movie from the watchlist
-## Comments
-### PUT /api/comments/:id
-
-* Edits a comment
-### DELETE /api/comments/:id
-
-* Deletes a comment
-## Images
-### POST /api/images/
-
-* Creates a new image
-### DELETE /api/images/:id
-
-* Deletes an image
