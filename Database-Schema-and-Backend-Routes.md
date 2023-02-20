@@ -23,10 +23,10 @@
 
 * Logs out a user
 ## Reviews
-### GET /api/:movieId/reviews/:reviewId
+### GET /api/:movieId/reviews
 
 * Returns the reviews for the specific movie
-### POST /api/reviews/:reviewId
+### POST /api/:movieId/reviews
 
 * Creates a new review for the specific movie
 ### GET /api/reviews/:reviewId
@@ -35,25 +35,16 @@ Returns a single review
 ### DELETE /api/reviews/:reviewId
 
 * Deletes a single review
-## Characters
-### GET /api/characters/
+## Watchlist
+### GET /api/watchlist
 
-* Returns the information for all characters
-### POST /api/characters/
+* Returns the watchlist for the current user logged in
+### POST /api/watchlist
 
-* Creates a new character
-### GET /api/characters/:id
+* Creates(adds) a movie to the current users watchlist
+### DELETE /api/watchlist/:watchlistId
 
-* Returns the information for one character
-### PUT /api/characters/:id
-
-* Edits the information for one character
-### DELETE /api/characters/:id
-
-* Deletes a character
-### POST /api/characters/:id/comments/
-
-* Creates a new comment for a specific character
+* Deletes a movie from the watchlist
 ## Comments
 ### PUT /api/comments/:id
 
