@@ -67,3 +67,30 @@
   * When I'm on the `/movie/:movieId` pages:
     * I can click "Delete" to permanently delete a  review I have posted.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
+
+
+## Watchlist
+
+### Create(add) to Watchlist
+
+* As a logged in user, I want to be able add movies to my watchlist
+  * When I'm on the `/movie/:movieId` page:
+    * I can click a icon to add whichever movie im currently looking at to my watchlist
+      * So that I can keep a collection of what to watch next.
+
+### Viewing Watchlist
+
+* As a logged in user, I want to be able to view my selection of movies I have previously added to my personal watchlist
+  * When I'm on my watchlist `/watchlist` page:
+    * I can view all the movies I have clicked to be added to my watchlist from newest to oldest.
+    
+
+
+### Deleting Watchlist
+
+* As a logged in user, I want to be able to delete each movie from the watchlist.
+  * When I'm on the `/watchlist` page:
+    * I can click "Delete" to permanently delete a movie from the watchlist.
+      * So that when I decide I don't want to watch a movie, or I have just finished watching it; I can delete them from the watchlist.
+
