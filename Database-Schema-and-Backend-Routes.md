@@ -8,27 +8,27 @@
 * Returns the information for all users
 ### GET /api/users/:id
 
-Returns the information for one user
+* Returns the information for one user
 ## Sessions
 ### GET /api/auth/
 
-Returns the information for the logged in user
+* Returns the information for the logged in user
 ### POST /api/auth/signup
 
-Signs a new user up
+* Signs a new user up
 ### POST /api/auth/login
 
-Logs in a user
+* Logs in a user
 ### DELETE /api/auth/
 
-Logs out a user
+* Logs out a user
 ## Reviews
 ### GET /api/:movieId/reviews/:reviewId
 
-Returns the reviews for the specific movie
+* Returns the reviews for the specific movie
 ### POST /api/reviews/:reviewId
 
-Creates a new review for the specific movie
+* Creates a new review for the specific movie
 ### GET /api/reviews/:reviewId
 
 Returns a single review
