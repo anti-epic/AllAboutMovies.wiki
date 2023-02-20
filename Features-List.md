@@ -23,5 +23,8 @@ Name, Description ratings, overview, director, cast, film still, release date, r
 ## 6. Ratings
 * Logged in users can post a rating for a movie or show
 * Logged in users can view their the average ratings for a movie or show
+# Bonus Features
 ## 7. Search
 * you can search for specific movies/shows
+## 8. Trailers
+* adding trailers to movies/shows
