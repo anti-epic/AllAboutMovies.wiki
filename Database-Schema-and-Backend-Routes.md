@@ -48,23 +48,23 @@ Returns a single review
 ### PUT /api/characters/:id
 
 * Edits the information for one character
-DELETE /api/characters/:id
+### DELETE /api/characters/:id
 
 * Deletes a character
-POST /api/characters/:id/comments/
+### POST /api/characters/:id/comments/
 
 * Creates a new comment for a specific character
-Comments
-PUT /api/comments/:id
+## Comments
+### PUT /api/comments/:id
 
 * Edits a comment
-DELETE /api/comments/:id
+### DELETE /api/comments/:id
 
 * Deletes a comment
-Images
-POST /api/images/
+## Images
+### POST /api/images/
 
-Creates a new image
-DELETE /api/images/:id
+* Creates a new image
+### DELETE /api/images/:id
 
-Deletes an image
+* Deletes an image
