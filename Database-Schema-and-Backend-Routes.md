@@ -34,33 +34,33 @@
 Returns a single review
 ### DELETE /api/reviews/:reviewId
 
-Deletes a single review
-Characters
+* Deletes a single review
+## Characters
 ### GET /api/characters/
 
-Returns the information for all characters
+* Returns the information for all characters
 ### POST /api/characters/
 
-Creates a new character
+* Creates a new character
 ### GET /api/characters/:id
 
-Returns the information for one character
+* Returns the information for one character
 ### PUT /api/characters/:id
 
-Edits the information for one character
+* Edits the information for one character
 DELETE /api/characters/:id
 
-Deletes a character
+* Deletes a character
 POST /api/characters/:id/comments/
 
-Creates a new comment for a specific character
+* Creates a new comment for a specific character
 Comments
 PUT /api/comments/:id
 
-Edits a comment
+* Edits a comment
 DELETE /api/comments/:id
 
-Deletes a comment
+* Deletes a comment
 Images
 POST /api/images/
 
