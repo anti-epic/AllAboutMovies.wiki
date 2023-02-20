@@ -10,42 +10,42 @@ GET /api/users/:id
 
 Returns the information for one user
 ## Sessions
-GET /api/auth/
+### GET /api/auth/
 
 Returns the information for the logged in user
-POST /api/auth/signup
+### POST /api/auth/signup
 
 Signs a new user up
-POST /api/auth/login
+### POST /api/auth/login
 
 Logs in a user
-DELETE /api/auth/
+### DELETE /api/auth/
 
 Logs out a user
 ## Reviews
-GET /api/:movieId/reviews/:reviewId
+### GET /api/:movieId/reviews/:reviewId
 
 Returns the reviews for the specific movie
-POST /api/reviews/:reviewId
+### POST /api/reviews/:reviewId
 
 Creates a new review for the specific movie
-GET /api/reviews/:reviewId
+### GET /api/reviews/:reviewId
 
 Returns a single review
-DELETE /api/reviews/:reviewId
+### DELETE /api/reviews/:reviewId
 
 Deletes a single review
 Characters
-GET /api/characters/
+### GET /api/characters/
 
 Returns the information for all characters
-POST /api/characters/
+### POST /api/characters/
 
 Creates a new character
-GET /api/characters/:id
+### GET /api/characters/:id
 
 Returns the information for one character
-PUT /api/characters/:id
+### PUT /api/characters/:id
 
 Edits the information for one character
 DELETE /api/characters/:id
