@@ -45,3 +45,13 @@ Returns a single review
 ### DELETE /api/watchlist/:watchlistId
 
 * Deletes a movie from the watchlist
+## Likes
+### GET /api/:movieId/likes
+
+* Returns if the logged in user has liked the movie
+### POST /api/:movieId/likes
+
+* Creates(adds) a like to the movie
+### DELETE /api/:movieId/likes
+
+* Deletes the like from the user for the current movie
