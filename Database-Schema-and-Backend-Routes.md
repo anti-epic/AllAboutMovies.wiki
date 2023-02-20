@@ -55,3 +55,13 @@ Returns a single review
 ### DELETE /api/:movieId/likes
 
 * Deletes the like from the user for the current movie
+## Ratings
+### GET /api/:movieId/ratings
+
+* Returns the rating average for the current movie being viewed
+### POST /api/:movieId/ratings
+
+* Creates(adds) a rating for the movie
+### PUT /api/:movieId/ratings
+
+* Updates the rating for the current movie being viewed
