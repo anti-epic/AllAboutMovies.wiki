@@ -12,5 +12,6 @@
 
 
 ## Movie/Show Page
-![mainpageTop](https://user-images.githubusercontent.com/110782272/220217336-726b34b0-e5c3-47e7-a05b-acf2fe25e5ee.jpg)
-![homepageBottom](https://user-images.githubusercontent.com/110782272/220217339-a44a0941-cfac-460d-a40b-4425bd39db56.jpg)
+![moviePageTop](https://user-images.githubusercontent.com/110782272/220460328-d941fdfd-0568-41b0-a963-48a7821ff950.jpg)
+![moviepageBottom](https://user-images.githubusercontent.com/110782272/220460340-f099a7dc-8376-467f-8954-ba81dceb0fa6.jpg)
+
