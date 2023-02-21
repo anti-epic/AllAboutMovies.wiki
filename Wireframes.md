@@ -10,4 +10,4 @@
 ![image](https://user-images.githubusercontent.com/110782272/220215825-5f071a39-78ca-446d-b928-84bb0eb1a37c.png)
 
 
-## Splash Page
+## Movie/Show Page
