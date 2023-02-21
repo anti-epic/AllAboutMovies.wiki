@@ -6,5 +6,8 @@
 ![image](https://user-images.githubusercontent.com/110782272/220215695-c62dfb22-1e0c-4224-aa3e-cbfb88d57ac5.png)
 
 ## Home Page
-![image](https://user-images.githubusercontent.com/110782272/220215814-8b97f851-cd67-449a-b047-bb76235ccd1a.png)
+![image](https://user-images.githubusercontent.com/110782272/220215885-0f4320fb-bff4-4282-bc23-a0090df91d61.png)
 ![image](https://user-images.githubusercontent.com/110782272/220215825-5f071a39-78ca-446d-b928-84bb0eb1a37c.png)
+
+
+## Splash Page
