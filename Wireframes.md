@@ -14,4 +14,5 @@
 ## Movie/Show Page
 ![moviePageTop](https://user-images.githubusercontent.com/110782272/220460328-d941fdfd-0568-41b0-a963-48a7821ff950.jpg)
 ![moviepageBottom](https://user-images.githubusercontent.com/110782272/220460340-f099a7dc-8376-467f-8954-ba81dceb0fa6.jpg)
-
+reviews area if user clicks on view all reviews button
+![allreviews](https://user-images.githubusercontent.com/110782272/220465413-2a638bd0-0e30-408c-8721-e952af56a562.jpg)
