@@ -1,5 +1,6 @@
 
-![image](https://user-images.githubusercontent.com/110782272/220465311-a0a8cc48-5e27-47d1-a639-667bf7b37958.png)
+![dbschema](https://user-images.githubusercontent.com/110782272/221713987-ed9c6f38-76f5-4f9a-a095-a2faaea18093.png)
+
 
 # Backend Routes
 
